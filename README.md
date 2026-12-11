@@ -11,3 +11,5 @@ firebase emulators:start --project demo-test
 ```
 
 Abre <http://127.0.0.1:5000>. El identificador `demo-test` utiliza un proyecto de demostración y no despliega contenido a Firebase.
+
+En un entorno remoto (por ejemplo, un contenedor de desarrollo), reenvía el puerto `5000` desde el panel de puertos del editor y abre la URL local que este proporcione.
